@@ -29,6 +29,8 @@ website:
         text: About
       - href: whats-new.qmd
         text: What's New
+      - href: research.qmd
+        text: Research
       - href: archive.qmd
         text: ACC Baseball Explorer (Archive)
 
