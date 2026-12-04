@@ -10,12 +10,6 @@ include-in-header:
     <meta name="twitter:image" content="https://ballclubdata.com/images/ballclubdata.png">
 ---
 
-# Research & Applications
-
-The College Baseball Explorer provides more than historical statistics. By combining a comprehensive dataset of college baseball performance with statistical analysis and machine learning, it creates opportunities to explore questions about player evaluation, performance, and the game of baseball.
-
-This section highlights research projects and applied analytics developed using the College Baseball Explorer dataset. Each project demonstrates a practical application of historical college baseball data, from investigating trends in player performance to developing predictive models.
-
 ## Featured Research
 
 ### MLB Draft Prediction Model
@@ -31,11 +25,11 @@ The research uses player-season data from the ACC, Big Ten, Big 12, and SEC from
 - The advanced regression model achieved a mean absolute error of 102 draft picks, compared with 149 picks for the baseline model.
 - Advanced statistics provided modest improvements in predicting draft outcomes, although substantial uncertainty remains when estimating exact draft positions.
 
-[Read the Full Research Paper](https://github.com/hvb210/accbaseballr/blob/fedd8c5879e04f060c4252df78f15f2810755614/collegebaseballr-shiny/assets/College%20Baseball%20-%20MLB%20Draft%20Research%20Project.pdf)
+[Read the Full Research Paper](https://github.com/hvb210/accbaseballr/blob/fedd8c5879e04f060c4252df78f15f2810755614/collegebaseballr-shiny/assets/College%20Baseball%20-%20MLB%20Draft%20Research%20Project.pdf){target="_blank"}
 
 [Download the Research Paper (PDF)](https://github.com/hvb210/accbaseballr/raw/fedd8c5879e04f060c4252df78f15f2810755614/collegebaseballr-shiny/assets/College%20Baseball%20-%20MLB%20Draft%20Research%20Project.pdf)
 
-[View the Code on GitHub](https://github.com/hvb210/accbaseballr/tree/8cec2359bc2328bbe0451e1718e2e2e2429fa884/collegebaseballr-shiny)
+[View the Code on GitHub](https://github.com/hvb210/accbaseballr/tree/8cec2359bc2328bbe0451e1718e2e2e2429fa884/collegebaseballr-shiny){target="_blank"}
 
 ## Future Applications
 
