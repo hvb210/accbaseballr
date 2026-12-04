@@ -10,6 +10,23 @@ include-in-header:
     <meta name="twitter:image" content="https://ballclubdata.com/images/ballclubdata.png">
 ---
 
+## December 2026
+
+**Research**
+
+Added a Research section to Ball Club Data to highlight projects using the College Baseball Explorer dataset for statistical analysis and predictive modeling.
+
+The first featured project, the **MLB Draft Prediction Model**, uses historical college baseball statistics and XGBoost machine learning to investigate whether traditional and advanced statistics can predict MLB Draft outcomes.
+
+The project includes four predictive models:
+
+- Two classification models estimating the likelihood of a player being drafted
+- Two regression models estimating overall draft position for players predicted to be drafted
+
+The research evaluates player-season data from the ACC, Big Ten, Big 12, and SEC, with the 2026 season reserved for final model evaluation.
+
+You can read the full research paper and access the project code on GitHub through the Research page.
+
 ## August 2026
 
 **Batted-Ball Spray Charts**

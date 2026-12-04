@@ -29,7 +29,7 @@ The research uses player-season data from the ACC, Big Ten, Big 12, and SEC from
 
 [Download the Research Paper (PDF)](https://github.com/hvb210/accbaseballr/raw/fedd8c5879e04f060c4252df78f15f2810755614/collegebaseballr-shiny/assets/College%20Baseball%20-%20MLB%20Draft%20Research%20Project.pdf)
 
-[View the Code on GitHub](https://github.com/hvb210/accbaseballr/tree/8cec2359bc2328bbe0451e1718e2e2e2429fa884/collegebaseballr-shiny){target="_blank"}
+[View the Code on GitHub](https://github.com/hvb210/accbaseballr/blob/cd25d920fec034d612414daddb50fc1fab2a9d52/collegebaseballr-shiny/mlb_draft_model.R){target="_blank"}
 
 ## Future Applications
 
